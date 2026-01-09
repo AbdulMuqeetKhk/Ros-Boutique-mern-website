@@ -1,0 +1,9 @@
+
+{
+  "name": "Earthy Shoppe - Premium Artisan E-commerce",
+  "description": "A sophisticated MERN-inspired SPA with simulated full-stack capabilities, featuring a warm aesthetic, functional shopping cart, order management, admin dashboard, and a Gemini-powered style assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
